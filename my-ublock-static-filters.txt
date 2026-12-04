@@ -178,7 +178,6 @@ www.yahoo.co.jp##li:nth-of-type(34)
 www.yahoo.co.jp##li:nth-of-type(35)
 www.yahoo.co.jp##li:nth-of-type(36)
 www.yahoo.co.jp##li:nth-of-type(37)
-paypayfleamarket.yahoo.co.jp##html:style(zoom: 0.85 !important)
 
 !gmail
 mail.google.com##.mA.T-I-Js-IF.T-I-Js-Gs.T-I-ax7.nN.J-J5-Ji.T-I
